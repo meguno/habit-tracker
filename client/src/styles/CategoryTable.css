@@ -1,0 +1,139 @@
+.activity-card-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.activity-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.activity-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.activity-card h3 {
+  color: #667eea;
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  flex: 1;
+}
+
+.streak-badge {
+  background: linear-gradient(135deg, #fff3cd 0%, #ffecb5 100%);
+  color: #856404;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  margin-left: 8px;
+}
+
+.log-input-compact {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.log-input-compact input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 13px;
+  font-family: inherit;
+  transition: border-color 0.3s ease;
+}
+
+.log-input-compact input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.btn-small {
+  padding: 8px 14px;
+}
+
+.logs-table {
+  width: 100%;
+  font-size: 12px;
+  border-collapse: collapse;
+  margin-bottom: 12px;
+  flex: 1;
+}
+
+.logs-table tr {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.logs-table td {
+  padding: 8px 0;
+  color: #666;
+}
+
+.logs-table td.date {
+  color: #999;
+}
+
+.logs-table td.value {
+  font-weight: 600;
+  color: #667eea;
+}
+
+.no-logs-msg {
+  color: #999;
+  font-size: 12px;
+  padding: 8px 0;
+  font-style: italic;
+  flex: 1;
+}
+
+.view-details {
+  background: #f8f9ff;
+  color: #667eea;
+  border: 1px solid #e0e7ff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  text-align: center;
+  margin-top: auto;
+}
+
+.view-details:hover {
+  background: #e0e7ff;
+  border-color: #667eea;
+}
+
+@media (max-width: 768px) {
+  .activity-card {
+    padding: 16px;
+  }
+
+  .card-header {
+    flex-direction: column;
+  }
+
+  .streak-badge {
+    margin-left: 0;
+    margin-top: 8px;
+  }
+}
